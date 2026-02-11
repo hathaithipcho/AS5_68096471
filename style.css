@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Kanit', sans-serif;
+}
+
+.hero {
+    width: 100%;
+    min-height: 100vh;
+    background-image: linear-gradient(to right, rgba(255, 240, 245, 0.9), rgba(255, 255, 255, 0.2)), url(pic/bg3.jpg);
+    background-position: center;
+    background-size: cover;
+    padding: 10px 10%;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 150px;
+}
+
+nav ul {
+    flex: 1;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #8a6d75; 
+    font-weight: 500;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff8fb1;
+}
+
+.login-btn {
+    text-decoration: none;
+    color: #8a6d75;
+    margin-right: 25px;
+    font-weight: 500;
+}
+
+.content {
+    margin-top: 8%;
+    max-width: 600px;
+    padding: 40px; 
+    z-index: 2;
+}
+
+.content h1 {
+    font-size: 75px; 
+    color: #ff8fb1;
+    line-height: 1.1;
+    font-weight: 600;
+}
+
+.content p {
+    margin: 20px 0 40px;
+    color: #a0848a;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 15px 45px;
+    color: #fff;
+    background-image: linear-gradient(45deg, #ffb6c1, #ffd1dc); 
+    font-size: 16px;
+    border-radius: 50px; 
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 5px 15px rgba(255, 182, 193, 0.4);
+}
+
+.btn:hover {
+    background-image: linear-gradient(45deg, #ffd1dc, #ffb6c1);
+    transform: scale(1.1) translateY(-3px); 
+    box-shadow: 0 10px 20px rgba(255, 182, 193, 0.6);
+}
+
+.Features-img-anim {
+    width: 35%;
+    max-width: 450px;
+    position: absolute;
+    bottom: 0%;
+    right: 0%;
+    z-index: 1;
+}
+
+.anim {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: moveup 0.8s ease-out forwards;
+}
+
+.content h1.anim { animation-delay: 0.2s; }
+.content p.anim { animation-delay: 0.4s; }
+.content .btn.anim { animation-delay: 0.6s; }
+.Features-img-anim { 
+    animation: moveup 1s ease-out forwards; 
+    animation-delay: 0.8s; 
+    opacity: 0; 
+}
+
+@keyframes moveup {
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
